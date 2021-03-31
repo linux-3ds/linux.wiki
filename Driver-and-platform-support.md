@@ -23,10 +23,10 @@ This page has the status for driver bringup for 3DS Linux and is a good place to
 | GPU       | 0%     | Med      | [Baremetal implementation](https://github.com/profi200/open_agb_firm/blob/kernel_experiments/source/arm11/hardware/gfx.c) | Includes the display controller, command processor and DMA transfer unit
 | Backlight | 0%     | Med      | [Registers](https://3dbrew.org/wiki/LCD_Registers) |
 | CSND      | 0%     | Med      | [Baremetal implementation](https://github.com/profi200/open_agb_firm/blob/kernel_experiments/source/arm11/hardware/csnd.c) | Needs codec first, and this is only a simple multichannel output pipe
-| DSP       | 0%     | Low      | [Info](https://problemkaputt.de/gbatek.htm#3dssoundandmicrophone) [Registers](https://problemkaputt.de/gbatek.htm#dsixpertteakdsp) | Same as the DSP in the DSi, there hasn't been much RE done on it yet?
-| Camera    | 0%     | Low      |       | Not much info out there
-| Y2R       | 0%     | Low      |       | Color conversion hardware? Used by the camera
-| MVD       | 0%     | Low      |       | H264 hardware acceleration chip, only on new3DS
+| DSP       | 0%     | Extra    | [Info](https://problemkaputt.de/gbatek.htm#3dssoundandmicrophone) [Registers](https://problemkaputt.de/gbatek.htm#dsixpertteakdsp) | Same as the DSP in the DSi, there hasn't been much RE done on it yet?
+| Camera    | 0%     | Extra    |       | Not much info out there
+| Y2R       | 0%     | Extra    |       | Color conversion hardware? Used by the camera
+| MVD       | 0%     | Extra    |       | H264 hardware acceleration chip, only on new3DS
 | MIC       | 0%     | Low      | [Registers](http://3dbrew.org/wiki/MIC_Registers) | Microphone capture
 
 ### SPI subdevices:
