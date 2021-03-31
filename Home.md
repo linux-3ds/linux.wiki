@@ -1,4 +1,6 @@
-# How to build
+# How to build (kernel)
+
+TODO: dependencies
 
 ```sh
 $ ARCH=arm CROSS_COMPILE=arm-linux-gnueabi make -j$(nproc) nintendo3ds_defconfig
