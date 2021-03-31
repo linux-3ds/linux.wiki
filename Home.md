@@ -1,3 +1,5 @@
+[Table of Contents](https://github.com/linux-3ds/arm9linuxfw/wiki/Table-of-Contents)
+
 # How to build (kernel)
 
 TODO: dependencies
