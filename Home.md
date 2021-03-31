@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/linux-3ds/arm9linuxfw/wiki/Table-of-Contents)
+[Table of Contents](https://github.com/linux-3ds/linux/wiki/Table-of-Contents)
 
 # How to build (kernel)
 
