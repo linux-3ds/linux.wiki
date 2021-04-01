@@ -8,7 +8,7 @@ TODO: how to fetch initrd
 ```sh
 $ ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- make -j$(nproc) nintendo3ds_defconfig
 $ ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- make -j$(nproc)
-$ ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- make -j$(nproc) nintendo3ds_ctr.dtb
+$ ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- make -j$(nproc) ctr.dtb
 ```
 
 # Put on SD Card
