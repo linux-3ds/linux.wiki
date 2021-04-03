@@ -1,9 +1,27 @@
 [Table of Contents](https://github.com/linux-3ds/linux/wiki/Table-of-Contents)
 
-# How to build (kernel)
+# Install dependencies
 
-TODO: dependencies
-TODO: how to fetch initrd
+```sh
+$ sudo apt install gcc-arm-linux-gnueabi binutils-arm-linux-gnu
+```
+
+(TODO: there are more)
+
+# Fetch initrd (optional)
+
+This is optional if you know how to create your own rootfs.cpio.gz, otherwise you may use this simple one for now until we create a more full featured release.  This is the userspace that we bundle into the kernel image as a "ram disk" for simplicity so we can focus on driver development during kernel bringup.
+
+```sh
+$ cd linux
+$ wget https://github.com/ClangBuiltLinux/boot-utils/raw/main/images/arm/rootfs.cpio.zst
+$ zstd -d rootfs.cpio.zst
+$ gzip rootfs.cpio
+$ rm rootfs.cpio.zst
+```
+
+
+# How to build (kernel)
 
 ```sh
 $ ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- make -j$(nproc) nintendo3ds_defconfig
