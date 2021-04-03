@@ -18,7 +18,7 @@ This page has the status for driver bringup for 3DS Linux and is a good place to
 | SPI       | 100%   | High     | [Registers](https://3dbrew.org/wiki/SPI_Registers) | Doesn't support the autopolled modes
 | I2C       | 100%   | High     | [Registers](https://3dbrew.org/wiki/I2C_Registers) | Doesn't have protection against dangerous pokes
 | GPIO      | 50%    | High     | [Registers](https://problemkaputt.de/gbatek.htm#3dsgpioregisters) | Needs very special handling for interrupts
-| SDIO      | ~10%   | Med     | [Reference](https://problemkaputt.de/gbatek-dsi-sd-mmc-protocol-and-i-o-ports.htm) | There's a basic implementation in the `toshsd` driver but it needs to be reworked to support the 32bit FIFO and different base clock
+| SDHC      | ~60%   | Med      | [Reference](https://problemkaputt.de/gbatek-dsi-sd-mmc-protocol-and-i-o-ports.htm) | There's a basic implementation but it doesn't support the 32bit FIFO
 | Wireless  | 0%     | Med      | [Wifiboot](https://problemkaputt.de/wifiboot.htm) | Needs the SDIO bus driver
 | GPU       | 0%     | Med      | [Baremetal implementation](https://github.com/profi200/open_agb_firm/blob/kernel_experiments/source/arm11/hardware/gfx.c) | Includes the display controller, command processor and DMA transfer unit
 | Backlight | 0%     | Med      | [Registers](https://3dbrew.org/wiki/LCD_Registers) |
