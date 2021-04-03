@@ -25,17 +25,18 @@ $ rm rootfs.cpio.zst
 
 ```sh
 $ ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- make -j$(nproc) nintendo3ds_defconfig
-$ ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- make -j$(nproc)
-$ ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- make -j$(nproc) ctr.dtb
+$ ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- make -j$(nproc) nintendo3ds_ctr.dtb nintendo3ds_ktr.dtb zImage
 ```
 
 # Put on SD Card
 
-Place `arch/arm/boot/zImage` and `arch/arm/boot/dts/ctr.dtb` on the sdcard under `linux/`
+Place `arch/arm/boot/zImage`, `arch/arm/boot/dts/nintendo3ds_ctr.dtb`, and `arch/arm/boot/dts/nintendo3ds_ktr.dtb` on the sdcard under `linux/`
 
 example:
 
 ```sh
 $ cp arch/arm/boot/zImage /media/nick/6332-3234/linux/zImage
-$ cp arch/arm/boot/dts/ctr.dtb /media/nick/6332-3234/linux/.
+$ cp arch/arm/boot/dts/nintendo3ds_ctr.dtb /media/nick/6332-3234/linux/.
+$ cp arch/arm/boot/dts/nintendo3ds_ktr.dtb /media/nick/6332-3234/linux/.
+
 ```
