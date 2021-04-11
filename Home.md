@@ -8,6 +8,12 @@ $ sudo apt install gcc-arm-linux-gnueabi binutils-arm-linux-gnu
 
 (TODO: there are more)
 
+# Fetch sources
+
+```sh
+$ git clone https://github.com/linux-3ds/linux.git --depth=1
+```
+
 # Fetch initrd (optional)
 
 This is optional if you know how to create your own rootfs.cpio.gz, otherwise you may use this simple one for now until we create a more full featured release.  This is the userspace that we bundle into the kernel image as a "ram disk" for simplicity so we can focus on driver development during kernel bringup.
@@ -19,7 +25,6 @@ $ zstd -d rootfs.cpio.zst
 $ gzip rootfs.cpio
 $ rm rootfs.cpio.zst
 ```
-
 
 # How to build (kernel)
 
