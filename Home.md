@@ -30,7 +30,7 @@ $ rm rootfs.cpio.zst
 
 ```sh
 $ ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- make -j$(nproc) nintendo3ds_defconfig
-$ ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- make -j$(nproc) nintendo3ds_ctr.dtb nintendo3ds_ktr.dtb zImage
+$ ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- make -j$(nproc)
 ```
 
 # Put on SD Card
