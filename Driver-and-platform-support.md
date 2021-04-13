@@ -6,7 +6,7 @@ This page has the status for driver bringup for 3DS Linux and is a good place to
 | MPCore    | 100%   | High     | [TRM](https://developer.arm.com/documentation/ddi0360/f) | Supported by Linux
 | GIC       | 100%   | High     |       | Supported by Linux
 | SMP       | 33%    | High     | [Description](https://github.com/linux-3ds/linux/issues/2#issuecomment-810645850) | Only supports CPU1, no new3DS extra CPU support yet
-| Extra FCRAM | 0%   | High     | [Issue](https://github.com/linux-3ds/linux/issues/1) | Only for new3DS
+| Extra FCRAM | 100% | High     |  | Only for new3DS
 | CPU reclocking | 0% | High    | [Issue](https://github.com/linux-3ds/linux/issues/2) | Only for new3DS
 | Power management | ~5% | Med  | [Registers](https://3dbrew.org/wiki/PDN_Registers) | Some drivers support power management already but most dont, and we need platform-specific sleep modes
 | ARM9      | 50%    | High     | [arm9linuxfw](https://github.com/linux-3ds/arm9linuxfw) | Fully supported from Linux through VirtIO, it just needs a better firmware on the ARM9 side
@@ -17,8 +17,8 @@ This page has the status for driver bringup for 3DS Linux and is a good place to
 | :---      | :---:  |  :---:   | :---  | :---
 | SPI       | 100%   | High     | [Registers](https://3dbrew.org/wiki/SPI_Registers) | Doesn't support the autopolled modes
 | I2C       | 100%   | High     | [Registers](https://3dbrew.org/wiki/I2C_Registers) | Doesn't have protection against dangerous pokes
-| GPIO      | 50%    | High     | [Registers](https://problemkaputt.de/gbatek.htm#3dsgpioregisters) | Needs very special handling for interrupts
-| SDHC      | ~60%   | Med      | [Reference](https://problemkaputt.de/gbatek-dsi-sd-mmc-protocol-and-i-o-ports.htm) | There's a basic implementation but it doesn't support the 32bit FIFO
+| GPIO      | 100%   | High     | [Registers](https://problemkaputt.de/gbatek.htm#3dsgpioregisters) | Needs very special handling for interrupts
+| SDHC      | ~80%   | Med      | [Reference](https://problemkaputt.de/gbatek-dsi-sd-mmc-protocol-and-i-o-ports.htm) | There's a basic implementation but it doesn't support the 32bit FIFO
 | Wireless  | 0%     | Med      | [Wifiboot](https://problemkaputt.de/wifiboot.htm) | Needs the SDIO bus driver
 | GPU       | 0%     | Med      | [Baremetal implementation](https://github.com/profi200/open_agb_firm/blob/kernel_experiments/source/arm11/hardware/gfx.c) | Includes the display controller, command processor and DMA transfer unit
 | Backlight | 0%     | Med      | [Registers](https://3dbrew.org/wiki/LCD_Registers) |
@@ -43,7 +43,7 @@ This page has the status for driver bringup for 3DS Linux and is a good place to
 | Fuel gauge| 100%   | Med      | [Info](https://problemkaputt.de/gbatek.htm#3dsi2cmcu02h0fhstatus) | Supports retrieving the battery voltage, temperature, capacity and the status of the AC charger (connected or not)
 | RTC       | 100%   | Med      | [Info](https://problemkaputt.de/gbatek.htm#3dsi2cmcu30h3fhrealtimeclockrtc) | Supports both reading and writing the raw time
 | Accelerometer | 100%  | Low   | [Info](https://problemkaputt.de/gbatek.htm#3dsi2cmcu40h51haccelerometerpedometer) | The LIS331DLH is already supported in Linux but the 3DS exposes a different interface to it
-| Infrared  | 50%    | Low      | [Info](https://problemkaputt.de/gbatek.htm#3dsi2cinfraredreceivertransmitterirda) | The SC16IS750 is already supported in Linux but for some bizarre reason the initialization fails at some point
+| Infrared  | 90%    | Low      | [Info](https://problemkaputt.de/gbatek.htm#3dsi2cinfraredreceivertransmitterirda) | The SC16IS750 is already supported in Linux, needs more testing
 | LEDs      | 90%    | Low      | [Info](https://problemkaputt.de/gbatek.htm#3dsi2cmcu28h2ehledcontrol) | Only supports controlling the notification LED, the rest are not that important?
 | Regulators| 95%    | High     | [Info](https://problemkaputt.de/gbatek.htm#3dsi2cmcu20h24hpowercontrol) | Supports toggling regulators on and off but it waits for a fixed amount of time rather than for an interrupt
 
