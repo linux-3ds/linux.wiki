@@ -33,8 +33,8 @@ This page has the status for driver bringup for 3DS Linux and is a good place to
 | Name      | Status | Priority | Links | Notes
 | :---      | :---:  |  :---:   | :---  | :---
 | spi-nor   | 75%    | Low      |       | It's a regular chip that should be supported by the spi-nor driver but it has a custom ID that's not recognized
-| codec-ts  | 100%   | Med      |       | Touschreen/circlepad controller in CODEC
-| codec-snd | 0%     | Med      | [Baremetal implementation](https://github.com/profi200/open_agb_firm/blob/kernel_experiments/source/arm11/hardware/codec.c) | Sound controller in CODEC
+| touch     | 100%   | Med      |       | Touschreen/circlepad controller in CODEC
+| codec     | 0%     | Med      | [Baremetal implementation](https://github.com/profi200/open_agb_firm/blob/kernel_experiments/source/arm11/hardware/codec.c) | Sound controller in CODEC
 
 ### I2C subdevices:
 | Name      | Status | Priority | Links | Notes
@@ -43,6 +43,7 @@ This page has the status for driver bringup for 3DS Linux and is a good place to
 | Fuel gauge| 100%   | Med      | [Info](https://problemkaputt.de/gbatek.htm#3dsi2cmcu02h0fhstatus) | Supports retrieving the battery voltage, temperature, capacity and the status of the AC charger (connected or not)
 | RTC       | 100%   | Med      | [Info](https://problemkaputt.de/gbatek.htm#3dsi2cmcu30h3fhrealtimeclockrtc) | Supports both reading and writing the raw time
 | Accelerometer | 100%  | Low   | [Info](https://problemkaputt.de/gbatek.htm#3dsi2cmcu40h51haccelerometerpedometer) | The LIS331DLH is already supported in Linux but the 3DS exposes a different interface to it
+| Gyroscope | 50%    | Low      | [ITG-3200](https://problemkaputt.de/gbatek.htm#3dsi2cgyroscopeoldversion) [ITG-1010](https://problemkaputt.de/gbatek.htm#3dsi2cgyroscopenewversion) | The kernel fully supports the ITG-3200, but it needs a new driver for the ITG-1010
 | Infrared  | 90%    | Low      | [Info](https://problemkaputt.de/gbatek.htm#3dsi2cinfraredreceivertransmitterirda) | The SC16IS750 is already supported and seems to work in Linux, but the IR LED itself is never lit up when transferring data, needs more research
 | LEDs      | 90%    | Low      | [Info](https://problemkaputt.de/gbatek.htm#3dsi2cmcu28h2ehledcontrol) | Only supports controlling the notification LED, the rest are not that important?
 | Regulators| 95%    | High     | [Info](https://problemkaputt.de/gbatek.htm#3dsi2cmcu20h24hpowercontrol) | Supports toggling regulators on and off but it waits for a fixed amount of time rather than for an interrupt
