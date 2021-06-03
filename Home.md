@@ -3,7 +3,7 @@
 # Install dependencies
 
 ```sh
-$ sudo apt install gcc-arm-linux-gnueabi binutils-arm-linux-gnu
+$ sudo apt install gcc-arm-linux-gnueabi binutils-arm-linux-gnu flex bison libssl-dev
 ```
 
 (TODO: there are more)
