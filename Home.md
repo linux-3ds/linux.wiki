@@ -20,10 +20,7 @@ This is optional if you know how to create your own rootfs.cpio.gz, otherwise yo
 
 ```sh
 $ cd linux
-$ wget https://github.com/ClangBuiltLinux/boot-utils/raw/main/images/arm/rootfs.cpio.zst
-$ zstd -d rootfs.cpio.zst
-$ gzip rootfs.cpio
-$ rm rootfs.cpio.zst
+$ wget https://github.com/linux-3ds/buildroot/releases/download/latest/rootfs.cpio.gz
 ```
 
 # How to build (kernel)
