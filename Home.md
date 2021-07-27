@@ -39,5 +39,8 @@ example:
 $ cp arch/arm/boot/zImage /media/nick/6332-3234/linux/zImage
 $ cp arch/arm/boot/dts/nintendo3ds_ctr.dtb /media/nick/6332-3234/linux/.
 $ cp arch/arm/boot/dts/nintendo3ds_ktr.dtb /media/nick/6332-3234/linux/.
-
 ```
+
+# Log in
+
+The default rootfs will ask you a username and password, currently there are no users so you can log in as "root" with the password "toor" (without quotes).
